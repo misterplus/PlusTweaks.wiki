@@ -29,3 +29,7 @@ If **source** is set to true, then **levels** will be replaced with [0], if **so
 Which means you can write the example sentence in this way:
 
 `mods.plustweaks.LiquidInteraction.registerLiquidInteraction(<liquid:water>, <liquid:iron>, <blockstate:minecraft:iron_block>);`
+
+If the result is not as consistent as you think, you can try to swap the two liquid parameters (in a non-source interaction) for maybe better results.
+
+Also vertical interaction is also not very stable due to density reasons (denser liquids will consume lighter ones).
