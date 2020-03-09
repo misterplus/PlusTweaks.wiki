@@ -9,8 +9,12 @@ Removal of modded liquid interactions are currently not possible, I suggest look
 ### Adding
 There are two functions for adding a new liquid interaction:
 `mods.plustweaks.LiquidInteraction.registerLiquidInteraction(ILiquidStack liquid1, ILiquidStack liquid2, IBlockState block, int[] levels);`
+
 This means that when **liquid1** meets **liquid2**, and the height level of **liquid1** matches any value in **levels**, it'll produce the specified block.
+
 A height level of 0 means a liquid source, and the max value for a height level is 15.
+
 Example:
 `mods.plustweaks.LiquidInteraction.registerLiquidInteraction(<liquid:water>, <liquid:iron>, <blockstate:minecraft:iron_block>, [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]);`
+
 This means when molten iron from TConstruct meets a non-source water block, a iron block will be produced.
