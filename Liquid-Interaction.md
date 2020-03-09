@@ -2,7 +2,8 @@
 You can call the Liquid Interaction package by `mods.plustweaks.LiquidInteraction`.
 
 ### Removing
-If you want to remove any of the three vanilla liquid interactions, you can find those options in Plus Tweaks' config file.\ 
+If you want to remove any of the three vanilla liquid interactions, you can find those options in Plus Tweaks' config file.
+
 Removal of modded liquid interactions are currently not possible, I suggest looking into that mod's config file.
 
 ### Adding
