@@ -10,6 +10,6 @@ When **finite** is set to true, this will set the specified liquid finite, just 
 
 Example:
 
-`mods.plustweaks.LiquidProperties.setInfinite(<liquid:water>);`
+`mods.plustweaks.LiquidProperties.setInfinite(<liquid:water>, true);`
 
 This means infinite water is disabled.
