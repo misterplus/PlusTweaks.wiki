@@ -14,4 +14,5 @@ mods.plustweaks.Enchantment.lockEnchantment(<enchantment:minecraft:protection>, 
 ```
 
 Note that the code block above uses a IEnchantmentDefinition object and a Associative Array. For more information on how to get those varibles, check the crafttweaker official wiki page.
+
 This will make it that if the 7 * 2 * 7 area does not contain at least 5 stones and 3 grass blocks, the player won't be able to get protection enchantment (any level).
