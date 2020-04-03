@@ -2,7 +2,7 @@
 You can call the Enchantment package by `mods.plustweaks.Enchantment`.
 
 ### Locking
-## Lock by Enchants
+## Lock Enchants of all Levels
 `mods.plustweaks.Enchantment.lockEnchantment(IEnchantmentDefinition enchant, Map<IBlockState, Integer> blocks);`
 
 You can use this method to lock certain enchantments, those enchantments will not appear in a enchantment table if the 7 * 2 * 7 (x * y * z) area (counting up) centered around the table does not contain the **blocks** specified.
@@ -17,7 +17,7 @@ Note that the code block above uses a IEnchantmentDefinition object and a Associ
 
 This will make it that if the 7 * 2 * 7 area does not contain at least 5 stones and 3 grass blocks, the player won't be able to get protection enchantment (any level).
 
-## Lock by Leveled Enchantments
+## Lock Leveled Enchantments
 `mods.plustweaks.Enchantment.lockEnchantment(IEnchantment enchantment, Map<IBlockState, Integer> blocks);`
 
 This is pretty much the same as the one above, with the only difference being it requires an IEnchantment object instead of a IEnchantmentDefinition, which makes locking level-specific enchant possible.
